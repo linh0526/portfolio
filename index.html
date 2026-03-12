@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinhNg | Web Developer Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#home" class="logo">Linh<span>Ng.</span></a>
+            
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#services" class="nav-link" data-i18n="nav_services">Services</a></li>
+                    <li><a href="#resume" class="nav-link" data-i18n="nav_resume">Resume</a></li>
+                    <li><a href="#work" class="nav-link" data-i18n="nav_work">Work</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+                    <li><a href="#contact" class="hire-btn" data-i18n="btn_hire">Hire me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero visible" id="home">
+            <div class="container">
+                <div class="hero-text">
+                    <p class="hero-subtitle" data-i18n="hero_subtitle">Web Developer</p>
+                    <h1 class="hero-title">
+                        <span class="prefix" data-i18n="hero_title_prefix">Hello I'm</span>
+                        <span class="name">LinhNg</span> ;
+                    </h1>
+                    <p class="hero-desc" data-i18n="hero_desc">"Transforming code into experiences. Specializing in building modern full-stack applications with the philosophy: Minimalist design - Optimized performance."</p>
+                    
+                    <div class="hero-btns">
+                        <a href="#" class="download-cv">
+                            <span data-i18n="btn_download_cv">DOWNLOAD CV</span> <i class="fas fa-download"></i>
+                        </a>
+                        <div class="socials">
+                            <a href="https://github.com/linh0526" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.youtube.com/@hoailinhnguyen3983" class="social-icon" title="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="https://www.facebook.com/nguyen.hoai.linh.96331" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-img-container">
+                    <div class="photo-wrapper">
+                        <img src="img/avt.png" alt="LinhNg">
+                    </div>
+                    <svg class="svg-outline" viewBox="0 0 500 500" fill="transparent" xmlns="http://www.w3.org/2000/svg">
+                        <circle class="segmented-circle" cx="250" cy="250" r="235" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats row as part of home or separate section -->
+        <section class="stats visible">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <div class="stat-num counter" data-target="1">0</div>
+                    <div class="stat-text" data-i18n="stat_years">Years of<br>Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num counter" data-target="11">0</div>
+                    <div class="stat-text" data-i18n="stat_projects">Projects<br>Completed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num counter" data-target="5">0</div>
+                    <div class="stat-text" data-i18n="stat_tech">Technologies<br>mastered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num counter" data-target="500">0</div>
+                    <div class="stat-text" data-i18n="stat_commits">Code<br>commits</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" style="padding: 100px 0; text-align: center;">
+            <div class="container">
+                <h2 style="font-size: 40px; margin-bottom: 20px;" data-i18n="services_title">Services</h2>
+                <p style="color: var(--text-muted);" data-i18n="services_soon">Coming Soon..</p>
+            </div>
+        </section>
+
+        <section id="work" class="work">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title" data-i18n="work_title">My Projects</h2>
+                    <p class="section-subtitle" data-i18n="work_subtitle">Dưới đây là một số dự án tiêu biểu tôi đã thực hiện, kết hợp giữa công nghệ hiện đại và trải nghiệm người dùng tối ưu.</p>
+                </div>
+
+                <div class="work-grid">
+                    <!-- Project 1: zeRoom -->
+                    <div class="project-card">
+                        <div class="project-img">
+                            <img src="img/zeroom.png" alt="zeRoom Project">
+                        </div>
+                        <div class="project-info">
+                            <p class="project-category" data-i18n="project_category_zeroom">Real Estate Platform</p>
+                            <h3 class="project-title" data-i18n="project_title_zeroom">zeRoom</h3>
+                            <p class="project-desc" data-i18n="project_desc_zeroom">Nền tảng tìm kiếm phòng trọ thông minh với bản đồ tương tác. Giúp người dùng dễ dàng tìm kiếm, lọc theo ngân sách và vị trí địa lý một cách trực quan.</p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">Next.js</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">Leaflet Map</span>
+                                <span class="tag">Vercel</span>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://zeroom.vercel.app/" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i> <span data-i18n="btn_live_demo">Live Demo</span>
+                                </a>
+                                <a href="https://github.com/linh0526" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i> <span data-i18n="btn_github">GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- More projects can be added here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="controls-container">
+        <button class="control-btn" id="lang-toggle" title="Switch Language">EN</button>
+        <button class="control-btn" id="theme-toggle" title="Toggle Theme">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <footer>
+        <div class="container" style="padding: 40px 0; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);">
+            <p>&copy; 2026 linh0526. <span data-i18n="footer_rights">All Rights Reserved.</span></p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
