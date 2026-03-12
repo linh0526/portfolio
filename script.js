@@ -70,6 +70,7 @@ const translations = {
         btn_download_cv: "DOWNLOAD CV",
         stat_years: "Years of<br>Experience",
         stat_projects: "Projects<br>Completed",
+        stat_projects_count: "12",
         stat_tech: "Technologies<br>mastered",
         stat_commits: "Code<br>commits",
         services_title: "Services",
@@ -81,6 +82,9 @@ const translations = {
         project_desc_zeroom: "Smart room-finding platform with interactive maps. Helps users easily search and filter by budget and geographic location intuitively.",
         btn_live_demo: "Live Demo",
         btn_github: "GitHub",
+        project_category_battleship: "Online Strategy Game",
+        project_title_battleship: "Battleship Command",
+        project_desc_battleship: "A strategic naval combat game with a futuristic sci-fi aesthetic. Features real-time PvP, AI training modes, and global leadboards.",
         footer_rights: "All Rights Reserved."
     },
     vi: {
@@ -96,6 +100,7 @@ const translations = {
         btn_download_cv: "TẢI CV",
         stat_years: "Năm<br>Kinh nghiệm",
         stat_projects: "Dự án<br>Hoàn thành",
+        stat_projects_count: "12",
         stat_tech: "Công nghệ<br>Làm chủ",
         stat_commits: "Lần<br>Commit code",
         services_title: "Dịch vụ",
@@ -107,6 +112,9 @@ const translations = {
         project_desc_zeroom: "Nền tảng tìm kiếm phòng trọ thông minh với bản đồ tương tác. Giúp người dùng dễ dàng tìm kiếm, lọc theo ngân sách và vị trí địa lý một cách trực quan.",
         btn_live_demo: "Bản thử",
         btn_github: "GitHub",
+        project_category_battleship: "Trò chơi Chiến thuật Trực tuyến",
+        project_title_battleship: "Battleship Command",
+        project_desc_battleship: "Trò chơi bắn tàu chiến thuật với phong cách khoa học viễn tưởng. Hỗ trợ đấu PvP thời gian thực, luyện tập với AI và bảng xếp hạng toàn cầu.",
         footer_rights: "Bảo lưu mọi quyền."
     }
 };
@@ -122,6 +130,16 @@ function setLanguage(lang) {
             el.innerHTML = translations[lang][key];
         }
     });
+
+    // Update dynamic numbers like stats
+    document.querySelectorAll('[data-i18n-target]').forEach(el => {
+        const key = el.getAttribute('data-i18n-target');
+        if (translations[lang][key]) {
+            el.setAttribute('data-target', translations[lang][key]);
+            el.innerText = translations[lang][key]; // For static update if needed
+        }
+    });
+
     langToggle.innerText = lang === 'en' ? 'VI' : 'EN';
     localStorage.setItem('lang', lang);
 }
